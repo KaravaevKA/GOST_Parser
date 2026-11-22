@@ -9,7 +9,7 @@ def load_tolerance_data(json_path="data/gost_h_h_tolerances.json"):
 
 def suggest_nominal(actual):
     """Округляет фактический диаметр до ближайшего целого (можно до 0.5, но для начала целое)"""
-    return round(actual)
+    return float(actual)
 
 
 def find_grade_for_actual(actual, nominal, tolerance_data, surface_type):

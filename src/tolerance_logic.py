@@ -2,8 +2,8 @@
 
 
 def suggest_nominal(actual_diameter):
-    """Пока что предлагает ближайший целый номинал, как исходная программа."""
-    return round(actual_diameter)
+    """Использует распознанный диаметр как целевой номинал."""
+    return float(actual_diameter)
 
 
 def grade_options(actual_diameter, nominal, tolerance_data, surface_type):

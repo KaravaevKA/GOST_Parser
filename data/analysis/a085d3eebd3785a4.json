@@ -3,29 +3,1473 @@
   "stock": {
     "surface_shift_um": 0.0,
     "curvature_um_per_mm": 0.0,
-    "length_mm": 1.0
+    "length_mm": 1.0,
+    "surface_roughness_um": 150.0,
+    "surface_defect_layer_um": 150.0
   },
   "stages": [],
+  "processing_routes": {
+    "diametral:face:0": {
+      "operation_count": 0,
+      "stock_grade": 16,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:1": {
+      "operation_count": 3,
+      "stock_grade": 15,
+      "operations": [
+        {
+          "number": 1,
+          "operation": null,
+          "grade": null,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 2,
+          "operation": null,
+          "grade": null,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 3,
+          "operation": null,
+          "grade": null,
+          "setup_error_um": 0.0
+        }
+      ],
+      "calculation": {
+        "complete": false,
+        "message": "Для операции 1 выберите операцию и квалитет."
+      }
+    },
+    "diametral:face:2": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:5": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:6": {
+      "operation_count": 3,
+      "stock_grade": 15,
+      "operations": [
+        {
+          "number": 1,
+          "operation": "Черновое точение",
+          "grade": 12,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 2,
+          "operation": "Чистовое точение",
+          "grade": 8,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 3,
+          "operation": "Чистовое шлифование",
+          "grade": 7,
+          "setup_error_um": 0.0
+        }
+      ],
+      "calculation": {
+        "complete": true,
+        "kind": "rotational",
+        "direction": 1,
+        "final_nominal_mm": 22.0,
+        "stock_nominal_mm": 23.7435,
+        "stock_state": "machined_blank",
+        "drill_diameter_mm": null,
+        "drill_diameter_catalog_mm": null,
+        "steps": [
+          {
+            "number": 1,
+            "operation": "Черновое точение",
+            "grade": 12,
+            "roughness_before_um": 150.0,
+            "defect_layer_before_um": 150.0,
+            "roughness_um": 115.0,
+            "defect_layer_um": 75.0,
+            "ky": 0.06,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 600.0,
+            "grade_before": 15,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 23.7435,
+            "nominal_after_mm": 22.6185,
+            "technological_size_mm": 22.6185,
+            "size_change_mm": 1.125,
+            "mean_allowance_um": 1125.0,
+            "tolerance_before_um": 840.0,
+            "tolerance_after_um": 210.0,
+            "tolerance_after_mm": 0.21
+          },
+          {
+            "number": 2,
+            "operation": "Чистовое точение",
+            "grade": 8,
+            "roughness_before_um": 115.0,
+            "defect_layer_before_um": 75.0,
+            "roughness_um": 20.0,
+            "defect_layer_um": 25.0,
+            "ky": 0.04,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 380.0,
+            "grade_before": 12,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 22.6185,
+            "nominal_after_mm": 22.117,
+            "technological_size_mm": 22.117,
+            "size_change_mm": 0.5015000000000001,
+            "mean_allowance_um": 501.50000000000006,
+            "tolerance_before_um": 210.0,
+            "tolerance_after_um": 33.0,
+            "tolerance_after_mm": 0.033
+          },
+          {
+            "number": 3,
+            "operation": "Чистовое шлифование",
+            "grade": 7,
+            "roughness_before_um": 20.0,
+            "defect_layer_before_um": 25.0,
+            "roughness_um": 10.0,
+            "defect_layer_um": 25.0,
+            "ky": 1.0,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 90.0,
+            "grade_before": 8,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 22.117,
+            "nominal_after_mm": 22.0,
+            "technological_size_mm": 22.0,
+            "size_change_mm": 0.11700000000000088,
+            "mean_allowance_um": 117.00000000000088,
+            "tolerance_before_um": 33.0,
+            "tolerance_after_um": 21.0,
+            "tolerance_after_mm": 0.021
+          }
+        ],
+        "intermediate_nominals_mm": [
+          23.7435,
+          22.6185,
+          22.117
+        ],
+        "geometry_validation": {
+          "actual_mm": 22.0,
+          "nominal_mm": 22.0,
+          "grade": 7,
+          "lower_limit_mm": 21.979,
+          "upper_limit_mm": 22.0,
+          "within_tolerance": true
+        }
+      }
+    },
+    "diametral:face:10": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:12": {
+      "operation_count": 0,
+      "stock_grade": 16,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:14": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:15": {
+      "operation_count": 3,
+      "stock_grade": 17,
+      "operations": [
+        {
+          "number": 1,
+          "operation": "Черновое точение",
+          "grade": 12,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 2,
+          "operation": "Получистовое точение",
+          "grade": 9,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 3,
+          "operation": "Чистовое точение",
+          "grade": 8,
+          "setup_error_um": 0.0
+        }
+      ],
+      "calculation": {
+        "complete": true,
+        "kind": "rotational",
+        "direction": 1,
+        "final_nominal_mm": 21.0,
+        "stock_nominal_mm": 23.528499999999998,
+        "stock_state": "machined_blank",
+        "drill_diameter_mm": null,
+        "drill_diameter_catalog_mm": null,
+        "steps": [
+          {
+            "number": 1,
+            "operation": "Черновое точение",
+            "grade": 12,
+            "roughness_before_um": 150.0,
+            "defect_layer_before_um": 150.0,
+            "roughness_um": 115.0,
+            "defect_layer_um": 75.0,
+            "ky": 0.06,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 600.0,
+            "grade_before": 17,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 23.528499999999998,
+            "nominal_after_mm": 21.7735,
+            "technological_size_mm": 21.7735,
+            "size_change_mm": 1.754999999999999,
+            "mean_allowance_um": 1754.999999999999,
+            "tolerance_before_um": 2100.0,
+            "tolerance_after_um": 210.0,
+            "tolerance_after_mm": 0.21
+          },
+          {
+            "number": 2,
+            "operation": "Получистовое точение",
+            "grade": 9,
+            "roughness_before_um": 115.0,
+            "defect_layer_before_um": 75.0,
+            "roughness_um": 50.0,
+            "defect_layer_um": 60.0,
+            "ky": 0.05,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 380.0,
+            "grade_before": 12,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 21.7735,
+            "nominal_after_mm": 21.2625,
+            "technological_size_mm": 21.2625,
+            "size_change_mm": 0.5109999999999992,
+            "mean_allowance_um": 510.9999999999992,
+            "tolerance_before_um": 210.0,
+            "tolerance_after_um": 52.0,
+            "tolerance_after_mm": 0.052
+          },
+          {
+            "number": 3,
+            "operation": "Чистовое точение",
+            "grade": 8,
+            "roughness_before_um": 50.0,
+            "defect_layer_before_um": 60.0,
+            "roughness_um": 20.0,
+            "defect_layer_um": 25.0,
+            "ky": 0.04,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 220.0,
+            "grade_before": 9,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 21.2625,
+            "nominal_after_mm": 21.0,
+            "technological_size_mm": 21.0,
+            "size_change_mm": 0.2624999999999993,
+            "mean_allowance_um": 262.4999999999993,
+            "tolerance_before_um": 52.0,
+            "tolerance_after_um": 33.0,
+            "tolerance_after_mm": 0.033
+          }
+        ],
+        "intermediate_nominals_mm": [
+          23.528499999999998,
+          21.7735,
+          21.2625
+        ],
+        "geometry_validation": {
+          "actual_mm": 21.0,
+          "nominal_mm": 21.0,
+          "grade": 8,
+          "lower_limit_mm": 20.967,
+          "upper_limit_mm": 21.0,
+          "within_tolerance": true
+        }
+      }
+    },
+    "diametral:face:17": {
+      "operation_count": 0,
+      "stock_grade": 16,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:20": {
+      "operation_count": 2,
+      "stock_grade": 15,
+      "operations": [
+        {
+          "number": 1,
+          "operation": "Сверление",
+          "grade": 12,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 2,
+          "operation": "Черновое фрезерование",
+          "grade": 11,
+          "setup_error_um": 0.0
+        }
+      ],
+      "calculation": {
+        "complete": true,
+        "kind": "rotational",
+        "direction": -1,
+        "final_nominal_mm": 18.0,
+        "stock_nominal_mm": 0.0,
+        "stock_state": "solid_no_hole",
+        "drill_diameter_mm": 17.3,
+        "drill_diameter_catalog_mm": [
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0,
+          1.1,
+          1.2,
+          1.3,
+          1.4,
+          1.5,
+          1.6,
+          1.7,
+          1.8,
+          1.9,
+          2.0,
+          2.1,
+          2.2,
+          2.3,
+          2.4,
+          2.5,
+          2.6,
+          2.7,
+          2.8,
+          2.9,
+          3.0,
+          3.1,
+          3.2,
+          3.3,
+          3.4,
+          3.5,
+          3.6,
+          3.7,
+          3.8,
+          3.9,
+          4.0,
+          4.1,
+          4.2,
+          4.3,
+          4.4,
+          4.5,
+          4.6,
+          4.7,
+          4.8,
+          4.9,
+          5.0,
+          5.1,
+          5.2,
+          5.3,
+          5.4,
+          5.5,
+          5.6,
+          5.7,
+          5.8,
+          5.9,
+          6.0,
+          6.1,
+          6.2,
+          6.3,
+          6.4,
+          6.5,
+          6.6,
+          6.7,
+          6.8,
+          6.9,
+          7.0,
+          7.1,
+          7.2,
+          7.3,
+          7.4,
+          7.5,
+          7.6,
+          7.7,
+          7.8,
+          7.9,
+          8.0,
+          8.1,
+          8.2,
+          8.3,
+          8.4,
+          8.5,
+          8.6,
+          8.7,
+          8.8,
+          8.9,
+          9.0,
+          9.1,
+          9.2,
+          9.3,
+          9.4,
+          9.5,
+          9.6,
+          9.7,
+          9.8,
+          9.9,
+          10.0,
+          10.1,
+          10.2,
+          10.3,
+          10.4,
+          10.5,
+          10.6,
+          10.7,
+          10.8,
+          10.9,
+          11.0,
+          11.1,
+          11.2,
+          11.3,
+          11.4,
+          11.5,
+          11.6,
+          11.7,
+          11.8,
+          11.9,
+          12.0,
+          12.1,
+          12.2,
+          12.3,
+          12.4,
+          12.5,
+          12.6,
+          12.7,
+          12.8,
+          12.9,
+          13.0,
+          13.1,
+          13.2,
+          13.3,
+          13.4,
+          13.5,
+          13.6,
+          13.7,
+          13.8,
+          13.9,
+          14.0,
+          14.1,
+          14.2,
+          14.3,
+          14.4,
+          14.5,
+          14.6,
+          14.7,
+          14.8,
+          14.9,
+          15.0,
+          15.1,
+          15.2,
+          15.3,
+          15.4,
+          15.5,
+          15.6,
+          15.7,
+          15.8,
+          15.9,
+          16.0,
+          16.1,
+          16.2,
+          16.3,
+          16.4,
+          16.5,
+          16.6,
+          16.7,
+          16.8,
+          16.9,
+          17.0,
+          17.1,
+          17.2,
+          17.3,
+          17.4,
+          17.5,
+          17.6,
+          17.7,
+          17.8,
+          17.9,
+          18.0,
+          18.1,
+          18.2,
+          18.3,
+          18.4,
+          18.5,
+          18.6,
+          18.7,
+          18.8,
+          18.9,
+          19.0,
+          19.1,
+          19.2,
+          19.3,
+          19.4,
+          19.5,
+          19.6,
+          19.7,
+          19.8,
+          19.9,
+          20.0,
+          20.25,
+          20.5,
+          20.75,
+          21.0,
+          21.25,
+          21.5,
+          21.75,
+          22.0,
+          22.25,
+          22.5,
+          22.75,
+          23.0,
+          23.25,
+          23.5,
+          23.75,
+          24.0,
+          24.25,
+          24.5,
+          24.75,
+          25.0,
+          25.25,
+          25.5,
+          25.75,
+          26.0,
+          26.25,
+          26.5,
+          26.75,
+          27.0,
+          27.25,
+          27.5,
+          27.75,
+          28.0,
+          28.25,
+          28.5,
+          28.75,
+          29.0,
+          29.25,
+          29.5,
+          29.75,
+          30.0,
+          30.25,
+          30.5,
+          30.75,
+          31.0,
+          31.25,
+          31.5,
+          32.0,
+          33.0,
+          34.0,
+          35.0,
+          36.0,
+          37.0,
+          38.0,
+          39.0,
+          40.0,
+          41.0,
+          42.0,
+          43.0,
+          44.0,
+          45.0,
+          46.0,
+          47.0,
+          48.0,
+          49.0,
+          50.0,
+          51.0,
+          52.0,
+          53.0,
+          54.0,
+          55.0,
+          56.0,
+          57.0,
+          58.0,
+          59.0,
+          60.0,
+          61.0,
+          62.0,
+          63.0,
+          64.0,
+          65.0,
+          66.0,
+          67.0,
+          68.0,
+          69.0,
+          70.0,
+          71.0,
+          72.0,
+          73.0,
+          74.0,
+          75.0,
+          76.0,
+          77.0,
+          78.0,
+          79.0,
+          80.0
+        ],
+        "steps": [
+          {
+            "number": 1,
+            "operation": "Сверление",
+            "grade": 12,
+            "roughness_before_um": 150.0,
+            "defect_layer_before_um": 150.0,
+            "roughness_um": 150.0,
+            "defect_layer_um": 100.0,
+            "ky": 1.0,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": null,
+            "grade_before": 15,
+            "creates_hole_from_solid": true,
+            "nominal_before_mm": 0.0,
+            "nominal_after_mm": 17.3,
+            "technological_size_mm": 17.3,
+            "size_change_mm": null,
+            "mean_allowance_um": null,
+            "drill_diameter_mm": 17.3,
+            "tolerance_after_um": 180.0
+          },
+          {
+            "number": 2,
+            "operation": "Черновое фрезерование",
+            "grade": 11,
+            "roughness_before_um": 150.0,
+            "defect_layer_before_um": 100.0,
+            "roughness_um": 150.0,
+            "defect_layer_um": 100.0,
+            "ky": 1.0,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 500.0,
+            "grade_before": 12,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 17.3,
+            "nominal_after_mm": 18.0,
+            "technological_size_mm": 18.0,
+            "size_change_mm": 0.6999999999999993,
+            "mean_allowance_um": 18000.0,
+            "tolerance_before_um": 180.0,
+            "tolerance_after_um": 130.0,
+            "tolerance_after_mm": 0.13
+          }
+        ],
+        "intermediate_nominals_mm": [
+          17.3,
+          18.0
+        ],
+        "geometry_validation": {
+          "actual_mm": 18.0,
+          "nominal_mm": 18.0,
+          "grade": 11,
+          "lower_limit_mm": 18.0,
+          "upper_limit_mm": 18.13,
+          "within_tolerance": true
+        }
+      }
+    },
+    "diametral:face:23": {
+      "operation_count": 3,
+      "stock_grade": 17,
+      "operations": [
+        {
+          "operation": null,
+          "grade": null,
+          "number": 1
+        },
+        {
+          "operation": null,
+          "grade": null,
+          "number": 2
+        },
+        {
+          "operation": null,
+          "grade": null,
+          "number": 3
+        }
+      ],
+      "calculation": {
+        "complete": false,
+        "message": "Для операции 1 выберите операцию и квалитет."
+      }
+    },
+    "diametral:face:25": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "diametral:face:27": {
+      "operation_count": 3,
+      "stock_grade": 15,
+      "operations": [
+        {
+          "number": 1,
+          "operation": "Черновое точение",
+          "grade": 12,
+          "setup_error_um": 320.0
+        },
+        {
+          "number": 2,
+          "operation": "Получистовое точение",
+          "grade": 10,
+          "setup_error_um": 0.0
+        },
+        {
+          "number": 3,
+          "operation": "Чистовое точение",
+          "grade": 8,
+          "setup_error_um": 0.0
+        }
+      ],
+      "calculation": {
+        "complete": true,
+        "kind": "rotational",
+        "direction": 1,
+        "final_nominal_mm": 23.0,
+        "stock_nominal_mm": 25.570500000000003,
+        "stock_state": "machined_blank",
+        "drill_diameter_mm": null,
+        "drill_diameter_catalog_mm": null,
+        "steps": [
+          {
+            "number": 1,
+            "operation": "Черновое точение",
+            "grade": 12,
+            "roughness_before_um": 150.0,
+            "defect_layer_before_um": 150.0,
+            "roughness_um": 115.0,
+            "defect_layer_um": 75.0,
+            "ky": 0.06,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 320.0,
+            "minimum_allowance_um": 1240.0,
+            "grade_before": 15,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 25.570500000000003,
+            "nominal_after_mm": 23.805500000000002,
+            "technological_size_mm": 23.805500000000002,
+            "size_change_mm": 1.7650000000000006,
+            "mean_allowance_um": 1765.0000000000005,
+            "tolerance_before_um": 840.0,
+            "tolerance_after_um": 210.0,
+            "tolerance_after_mm": 0.21
+          },
+          {
+            "number": 2,
+            "operation": "Получистовое точение",
+            "grade": 10,
+            "roughness_before_um": 115.0,
+            "defect_layer_before_um": 75.0,
+            "roughness_um": 50.0,
+            "defect_layer_um": 60.0,
+            "ky": 0.05,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 380.0,
+            "grade_before": 12,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 23.805500000000002,
+            "nominal_after_mm": 23.2785,
+            "technological_size_mm": 23.2785,
+            "size_change_mm": 0.527000000000001,
+            "mean_allowance_um": 527.000000000001,
+            "tolerance_before_um": 210.0,
+            "tolerance_after_um": 84.0,
+            "tolerance_after_mm": 0.084
+          },
+          {
+            "number": 3,
+            "operation": "Чистовое точение",
+            "grade": 8,
+            "roughness_before_um": 50.0,
+            "defect_layer_before_um": 60.0,
+            "roughness_um": 20.0,
+            "defect_layer_um": 25.0,
+            "ky": 0.04,
+            "spatial_deviation_um": 0.0,
+            "setup_error_um": 0.0,
+            "minimum_allowance_um": 220.0,
+            "grade_before": 10,
+            "creates_hole_from_solid": false,
+            "nominal_before_mm": 23.2785,
+            "nominal_after_mm": 23.0,
+            "technological_size_mm": 23.0,
+            "size_change_mm": 0.2785000000000011,
+            "mean_allowance_um": 278.5000000000011,
+            "tolerance_before_um": 84.0,
+            "tolerance_after_um": 33.0,
+            "tolerance_after_mm": 0.033
+          }
+        ],
+        "intermediate_nominals_mm": [
+          25.570500000000003,
+          23.805500000000002,
+          23.2785
+        ],
+        "geometry_validation": {
+          "actual_mm": 23.0,
+          "nominal_mm": 23.0,
+          "grade": 8,
+          "lower_limit_mm": 22.967,
+          "upper_limit_mm": 23.0,
+          "within_tolerance": true
+        }
+      }
+    },
+    "diametral:face:29": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:21": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:18": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:11": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:13": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:8": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:9": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:7": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:19": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:22": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:31": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:24": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:26": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:28": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:30": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:34": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:37": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:3": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    },
+    "longitudinal:face:4": {
+      "operation_count": 0,
+      "stock_grade": 17,
+      "operations": [],
+      "calculation": {
+        "complete": false,
+        "message": "Для расчёта задайте операции."
+      }
+    }
+  },
   "surfaces": [
     {
       "id": "1",
-      "description": ""
+      "description": "",
+      "process_meta": {}
     },
     {
       "id": "2",
-      "description": ""
+      "description": "",
+      "process_meta": {}
     },
     {
       "id": "3",
-      "description": ""
+      "description": "",
+      "process_meta": {}
     },
     {
       "id": "4",
-      "description": ""
+      "description": "",
+      "process_meta": {}
     },
     {
       "id": "5",
-      "description": ""
+      "description": "",
+      "process_meta": {}
+    },
+    {
+      "id": "D1",
+      "description": "Авто: вал, Ø20.2929 мм; осевая длина 6.0000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 20.2928932188134,
+        "face_index": 0,
+        "key": "diametral:face:0",
+        "length_mm": 6.00000000000003,
+        "linear_direction": 1,
+        "nominal_mm": 20.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D2-T1",
+      "description": "Авто: Заготовка перед оп. 1, IT15",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 15,
+        "nominal_mm": null,
+        "operation": "Заготовка",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:1",
+        "route_generated": true,
+        "tolerance_after_mm": null
+      }
+    },
+    {
+      "id": "D2-T2",
+      "description": "Авто: после оп. 1 — операция не выбрана",
+      "process_meta": {
+        "category": "diametral",
+        "grade": null,
+        "nominal_mm": null,
+        "operation": "операция не выбрана",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:1",
+        "route_generated": true,
+        "tolerance_after_mm": null
+      }
+    },
+    {
+      "id": "D2-T3",
+      "description": "Авто: после оп. 2 — операция не выбрана",
+      "process_meta": {
+        "category": "diametral",
+        "grade": null,
+        "nominal_mm": null,
+        "operation": "операция не выбрана",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:1",
+        "route_generated": true,
+        "tolerance_after_mm": null
+      }
+    },
+    {
+      "id": "D2",
+      "description": "Авто: вал, Ø23.0000 мм; осевая длина 1.0000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 23.0,
+        "face_index": 1,
+        "key": "diametral:face:1",
+        "length_mm": 1.0,
+        "linear_direction": 1,
+        "nominal_mm": 23.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D3",
+      "description": "Авто: отверстие, Ø16.0000 мм; осевая длина 5.3000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 16.0,
+        "face_index": 2,
+        "key": "diametral:face:2",
+        "length_mm": 5.300000000000001,
+        "linear_direction": 1,
+        "nominal_mm": 16.0,
+        "station_mm": null,
+        "surface_type": "hole"
+      }
+    },
+    {
+      "id": "D4",
+      "description": "Авто: вал, Ø25.0000 мм; осевая длина 1.6000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 25.0,
+        "face_index": 5,
+        "key": "diametral:face:5",
+        "length_mm": 1.6000000000000014,
+        "linear_direction": 1,
+        "nominal_mm": 25.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D5-T1",
+      "description": "Авто: Заготовка перед оп. 1; Ø23.7435 мм, IT15",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 15,
+        "nominal_mm": 23.7435,
+        "operation": "Заготовка",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:6",
+        "route_generated": true,
+        "tolerance_after_mm": 0.84
+      }
+    },
+    {
+      "id": "D5-T2",
+      "description": "Авто: после оп. 1 — Черновое точение; Ø22.6185 мм, IT12",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 12,
+        "nominal_mm": 22.6185,
+        "operation": "Черновое точение",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:6",
+        "route_generated": true,
+        "tolerance_after_mm": 0.21
+      }
+    },
+    {
+      "id": "D5-T3",
+      "description": "Авто: после оп. 2 — Чистовое точение; Ø22.1170 мм, IT8",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 8,
+        "nominal_mm": 22.117,
+        "operation": "Чистовое точение",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:6",
+        "route_generated": true,
+        "tolerance_after_mm": 0.033
+      }
+    },
+    {
+      "id": "D5",
+      "description": "Авто: вал, Ø22.0000 мм; осевая длина 5.8464 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 22.0,
+        "face_index": 6,
+        "key": "diametral:face:6",
+        "length_mm": 5.8464466094067,
+        "linear_direction": 1,
+        "nominal_mm": 22.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D6",
+      "description": "Авто: вал, Ø22.0000 мм; осевая длина 1.2000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 22.0,
+        "face_index": 10,
+        "key": "diametral:face:10",
+        "length_mm": 1.2000000000000002,
+        "linear_direction": 1,
+        "nominal_mm": 22.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D7",
+      "description": "Авто: вал, Ø20.2929 мм; осевая длина 0.8000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 20.2928932188134,
+        "face_index": 12,
+        "key": "diametral:face:12",
+        "length_mm": 0.7999999999999998,
+        "linear_direction": 1,
+        "nominal_mm": 20.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D8",
+      "description": "Авто: вал, Ø22.0000 мм; осевая длина 1.8000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 22.0,
+        "face_index": 14,
+        "key": "diametral:face:14",
+        "length_mm": 1.7999999999999998,
+        "linear_direction": 1,
+        "nominal_mm": 22.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D9-T1",
+      "description": "Авто: Заготовка перед оп. 1; Ø23.5285 мм, IT17",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 17,
+        "nominal_mm": 23.528499999999998,
+        "operation": "Заготовка",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:15",
+        "route_generated": true,
+        "tolerance_after_mm": 2.1
+      }
+    },
+    {
+      "id": "D9-T2",
+      "description": "Авто: после оп. 1 — Черновое точение; Ø21.7735 мм, IT12",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 12,
+        "nominal_mm": 21.7735,
+        "operation": "Черновое точение",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:15",
+        "route_generated": true,
+        "tolerance_after_mm": 0.21
+      }
+    },
+    {
+      "id": "D9-T3",
+      "description": "Авто: после оп. 2 — Получистовое точение; Ø21.2625 мм, IT9",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 9,
+        "nominal_mm": 21.2625,
+        "operation": "Получистовое точение",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:15",
+        "route_generated": true,
+        "tolerance_after_mm": 0.052
+      }
+    },
+    {
+      "id": "D9",
+      "description": "Авто: вал, Ø21.0000 мм; осевая длина 1.0000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 21.0,
+        "face_index": 15,
+        "key": "diametral:face:15",
+        "length_mm": 0.9999999999999964,
+        "linear_direction": 1,
+        "nominal_mm": 21.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D10",
+      "description": "Авто: вал, Ø20.3000 мм; осевая длина 2.0036 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 20.3,
+        "face_index": 17,
+        "key": "diametral:face:17",
+        "length_mm": 2.00355339059328,
+        "linear_direction": 1,
+        "nominal_mm": 20.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D11-T1",
+      "description": "Авто: Заготовка перед оп. 1; Ø0.0000 мм, IT15",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 15,
+        "nominal_mm": 0.0,
+        "operation": "Заготовка",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:20",
+        "route_generated": true,
+        "tolerance_after_mm": null
+      }
+    },
+    {
+      "id": "D11-T2",
+      "description": "Авто: после оп. 1 — Сверление; Ø17.3000 мм, IT12",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 12,
+        "nominal_mm": 17.3,
+        "operation": "Сверление",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:20",
+        "route_generated": true,
+        "tolerance_after_mm": 0.18
+      }
+    },
+    {
+      "id": "D11",
+      "description": "Авто: отверстие, Ø18.0000 мм; осевая длина 19.0000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 18.0,
+        "face_index": 20,
+        "key": "diametral:face:20",
+        "length_mm": 19.0,
+        "linear_direction": 1,
+        "nominal_mm": 18.0,
+        "station_mm": null,
+        "surface_type": "hole"
+      }
+    },
+    {
+      "id": "D12-T1",
+      "description": "Авто: Заготовка перед оп. 1; Ø25.5705 мм, IT15",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 15,
+        "nominal_mm": 25.570500000000003,
+        "operation": "Заготовка",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:27",
+        "route_generated": true,
+        "tolerance_after_mm": 0.84
+      }
+    },
+    {
+      "id": "D12-T2",
+      "description": "Авто: после оп. 1 — Черновое точение; Ø23.8055 мм, IT12",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 12,
+        "nominal_mm": 23.805500000000002,
+        "operation": "Черновое точение",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:27",
+        "route_generated": true,
+        "tolerance_after_mm": 0.21
+      }
+    },
+    {
+      "id": "D12-T3",
+      "description": "Авто: после оп. 2 — Получистовое точение; Ø23.2785 мм, IT10",
+      "process_meta": {
+        "category": "diametral",
+        "grade": 10,
+        "nominal_mm": 23.2785,
+        "operation": "Получистовое точение",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:27",
+        "route_generated": true,
+        "tolerance_after_mm": 0.084
+      }
+    },
+    {
+      "id": "D12",
+      "description": "Авто: вал, Ø23.0000 мм; осевая длина 0.8000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 23.0,
+        "face_index": 27,
+        "key": "diametral:face:27",
+        "length_mm": 0.8000000000000007,
+        "linear_direction": 1,
+        "nominal_mm": 23.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D13",
+      "description": "Авто: вал, Ø25.0000 мм; осевая длина 1.5000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 25.0,
+        "face_index": 25,
+        "key": "diametral:face:25",
+        "length_mm": 1.5,
+        "linear_direction": 1,
+        "nominal_mm": 25.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
+    },
+    {
+      "id": "D15",
+      "description": "Авто: вал, Ø25.0000 мм; осевая длина 1.3000 мм",
+      "process_meta": {
+        "category": "diametral",
+        "diameter_mm": 25.0,
+        "face_index": 29,
+        "key": "diametral:face:29",
+        "length_mm": 1.3000000000000007,
+        "linear_direction": 1,
+        "nominal_mm": 25.0,
+        "station_mm": null,
+        "surface_type": "shaft"
+      }
     }
   ],
   "links": [
@@ -36,7 +1480,8 @@
       "end": "2",
       "nominal_mm": 22.0,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": -0.021
+      "lower_deviation_mm": -0.021,
+      "process_meta": null
     },
     {
       "label": "D3.1",
@@ -45,7 +1490,8 @@
       "end": "2",
       "nominal_mm": 22.0,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": -0.021
+      "lower_deviation_mm": -0.021,
+      "process_meta": null
     },
     {
       "label": "Zd3.1",
@@ -54,7 +1500,8 @@
       "end": "3",
       "nominal_mm": 0.117,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "D1.5",
@@ -63,7 +1510,8 @@
       "end": "3",
       "nominal_mm": 22.1125,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": -0.033
+      "lower_deviation_mm": -0.033,
+      "process_meta": null
     },
     {
       "label": "D1.2",
@@ -72,7 +1520,8 @@
       "end": "4",
       "nominal_mm": 22.6225,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": -0.13
+      "lower_deviation_mm": -0.13,
+      "process_meta": null
     },
     {
       "label": "Zd1.5",
@@ -81,7 +1530,8 @@
       "end": "4",
       "nominal_mm": 0.4615,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "Zd1.2",
@@ -90,7 +1540,8 @@
       "end": "5",
       "nominal_mm": 0.5108,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "D1.2",
@@ -99,73 +1550,755 @@
       "end": "5",
       "nominal_mm": 25.8325,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": -0.13
+      "lower_deviation_mm": -0.13,
+      "process_meta": null
+    },
+    {
+      "label": "T1-D5",
+      "type": "Технологический размер",
+      "start": "D5",
+      "end": "D5-T2",
+      "nominal_mm": 22.6185,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.21,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:6",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z1-D5",
+      "type": "Припуск",
+      "start": "D5-T1",
+      "end": "D5-T2",
+      "nominal_mm": 1.125,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 1125.0,
+        "minimum_allowance_um": 600.0,
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:6",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T2-D5",
+      "type": "Технологический размер",
+      "start": "D5",
+      "end": "D5-T3",
+      "nominal_mm": 22.117,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.033,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:6",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z2-D5",
+      "type": "Припуск",
+      "start": "D5-T2",
+      "end": "D5-T3",
+      "nominal_mm": 0.5015,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 501.50000000000006,
+        "minimum_allowance_um": 380.0,
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:6",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T3-D5",
+      "type": "Технологический размер",
+      "start": "D5",
+      "end": "D5-T3",
+      "nominal_mm": 22.0,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.021,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:6",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z3-D5",
+      "type": "Припуск",
+      "start": "D5-T3",
+      "end": "D5",
+      "nominal_mm": 0.117,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 117.00000000000088,
+        "minimum_allowance_um": 90.0,
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:6",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "К-D5",
+      "type": "Конструкторский размер",
+      "start": "D5",
+      "end": "D5-T3",
+      "nominal_mm": 22.0,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.021,
+      "process_meta": {
+        "link_kind": "design",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:6",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T1-D9",
+      "type": "Технологический размер",
+      "start": "D9",
+      "end": "D9-T2",
+      "nominal_mm": 21.7735,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.21,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:15",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z1-D9",
+      "type": "Припуск",
+      "start": "D9-T1",
+      "end": "D9-T2",
+      "nominal_mm": 1.755,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 1754.999999999999,
+        "minimum_allowance_um": 600.0,
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:15",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T2-D9",
+      "type": "Технологический размер",
+      "start": "D9",
+      "end": "D9-T3",
+      "nominal_mm": 21.2625,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.052,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:15",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z2-D9",
+      "type": "Припуск",
+      "start": "D9-T2",
+      "end": "D9-T3",
+      "nominal_mm": 0.511,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 510.9999999999992,
+        "minimum_allowance_um": 380.0,
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:15",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T3-D9",
+      "type": "Технологический размер",
+      "start": "D9",
+      "end": "D9-T3",
+      "nominal_mm": 21.0,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.033,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:15",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z3-D9",
+      "type": "Припуск",
+      "start": "D9-T3",
+      "end": "D9",
+      "nominal_mm": 0.2625,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 262.4999999999993,
+        "minimum_allowance_um": 220.0,
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:15",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "К-D9",
+      "type": "Конструкторский размер",
+      "start": "D9",
+      "end": "D9-T3",
+      "nominal_mm": 21.0,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.033,
+      "process_meta": {
+        "link_kind": "design",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:15",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T1-D11",
+      "type": "Технологический размер",
+      "start": "D11",
+      "end": "D11-T2",
+      "nominal_mm": 17.3,
+      "upper_deviation_mm": 0.18,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:20",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T2-D11",
+      "type": "Технологический размер",
+      "start": "D11",
+      "end": "D11-T2",
+      "nominal_mm": 18.0,
+      "upper_deviation_mm": 0.13,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:20",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z2-D11",
+      "type": "Припуск",
+      "start": "D11-T2",
+      "end": "D11",
+      "nominal_mm": 18.0,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 18000.0,
+        "minimum_allowance_um": 500.0,
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:20",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "К-D11",
+      "type": "Конструкторский размер",
+      "start": "D11",
+      "end": "D11-T2",
+      "nominal_mm": 18.0,
+      "upper_deviation_mm": 0.13,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "design",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:20",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T1-D12",
+      "type": "Технологический размер",
+      "start": "D12",
+      "end": "D12-T2",
+      "nominal_mm": 23.8055,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.21,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:27",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z1-D12",
+      "type": "Припуск",
+      "start": "D12-T1",
+      "end": "D12-T2",
+      "nominal_mm": 1.765,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 1765.0000000000005,
+        "minimum_allowance_um": 1240.0,
+        "operation_number": 1,
+        "parent_source_key": "diametral:face:27",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T2-D12",
+      "type": "Технологический размер",
+      "start": "D12",
+      "end": "D12-T3",
+      "nominal_mm": 23.2785,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.084,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:27",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z2-D12",
+      "type": "Припуск",
+      "start": "D12-T2",
+      "end": "D12-T3",
+      "nominal_mm": 0.527,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 527.000000000001,
+        "minimum_allowance_um": 380.0,
+        "operation_number": 2,
+        "parent_source_key": "diametral:face:27",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "T3-D12",
+      "type": "Технологический размер",
+      "start": "D12",
+      "end": "D12-T3",
+      "nominal_mm": 23.0,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.033,
+      "process_meta": {
+        "link_kind": "technology",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:27",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "Z3-D12",
+      "type": "Припуск",
+      "start": "D12-T3",
+      "end": "D12",
+      "nominal_mm": 0.2785,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": 0.0,
+      "process_meta": {
+        "link_kind": "allowance",
+        "mean_allowance_um": 278.5000000000011,
+        "minimum_allowance_um": 220.0,
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:27",
+        "route_generated_link": true
+      }
+    },
+    {
+      "label": "К-D12",
+      "type": "Конструкторский размер",
+      "start": "D12",
+      "end": "D12-T3",
+      "nominal_mm": 23.0,
+      "upper_deviation_mm": 0.0,
+      "lower_deviation_mm": -0.033,
+      "process_meta": {
+        "link_kind": "design",
+        "operation_number": 3,
+        "parent_source_key": "diametral:face:27",
+        "route_generated_link": true
+      }
     }
   ],
   "longitudinal_surfaces": [
     {
       "id": "1",
-      "description": "0.000 мм"
+      "description": "0.000 мм",
+      "process_meta": {}
     },
     {
       "id": "2",
-      "description": "3.354 мм"
+      "description": "3.354 мм",
+      "process_meta": {}
     },
     {
       "id": "3",
-      "description": "5.154 мм"
+      "description": "5.154 мм",
+      "process_meta": {}
     },
     {
       "id": "4",
-      "description": "5.954 мм"
+      "description": "5.954 мм",
+      "process_meta": {}
     },
     {
       "id": "5",
-      "description": "7.154 мм"
+      "description": "7.154 мм",
+      "process_meta": {}
     },
     {
       "id": "6",
-      "description": "13.154 мм"
+      "description": "13.154 мм",
+      "process_meta": {}
     },
     {
       "id": "7",
-      "description": "19.000 мм"
+      "description": "19.000 мм",
+      "process_meta": {}
     },
     {
       "id": "8",
-      "description": "19.000 мм"
+      "description": "19.000 мм",
+      "process_meta": {}
     },
     {
       "id": "9",
-      "description": "20.600 мм"
+      "description": "20.600 мм",
+      "process_meta": {}
     },
     {
       "id": "10",
-      "description": "20.700 мм"
+      "description": "20.700 мм",
+      "process_meta": {}
     },
     {
       "id": "11",
-      "description": "21.400 мм"
+      "description": "21.400 мм",
+      "process_meta": {}
     },
     {
       "id": "12",
-      "description": "22.900 мм"
+      "description": "22.900 мм",
+      "process_meta": {}
     },
     {
       "id": "13",
-      "description": "23.700 мм"
+      "description": "23.700 мм",
+      "process_meta": {}
     },
     {
       "id": "14",
-      "description": "25.000 мм"
+      "description": "25.000 мм",
+      "process_meta": {}
     },
     {
       "id": "15",
-      "description": "25.500 мм"
+      "description": "25.500 мм",
+      "process_meta": {}
     },
     {
       "id": "16",
-      "description": "26.000 мм"
+      "description": "26.000 мм",
+      "process_meta": {}
+    },
+    {
+      "id": "LCAD1",
+      "description": "Авто: плоская грань STEP №22; положение по оси детали 0.000 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 21,
+        "key": "longitudinal:face:21",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 2.34291072916505e-15,
+        "station_mm": 2.34291072916505e-15,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD2",
+      "description": "Авто: плоская грань STEP №19; положение по оси детали 3.354 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 18,
+        "key": "longitudinal:face:18",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 3.35355339059328,
+        "station_mm": 3.35355339059328,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD3",
+      "description": "Авто: плоская грань STEP №12; положение по оси детали 5.154 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 11,
+        "key": "longitudinal:face:11",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 5.15355339059327,
+        "station_mm": 5.15355339059327,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD4",
+      "description": "Авто: плоская грань STEP №14; положение по оси детали 5.954 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 13,
+        "key": "longitudinal:face:13",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 5.95355339059327,
+        "station_mm": 5.95355339059327,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD5",
+      "description": "Авто: плоская грань STEP №9; положение по оси детали 7.154 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 8,
+        "key": "longitudinal:face:8",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 7.15355339059327,
+        "station_mm": 7.15355339059327,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD6",
+      "description": "Авто: плоская грань STEP №10; положение по оси детали 13.154 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 9,
+        "key": "longitudinal:face:9",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 13.1535533905933,
+        "station_mm": 13.1535533905933,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD7",
+      "description": "Авто: плоская грань STEP №8; положение по оси детали 19.000 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 7,
+        "key": "longitudinal:face:7",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 19.0,
+        "station_mm": 19.0,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD8",
+      "description": "Авто: плоская грань STEP №20; положение по оси детали 19.000 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 19,
+        "key": "longitudinal:face:19",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 19.0,
+        "station_mm": 19.0,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD9",
+      "description": "Авто: плоская грань STEP №23; положение по оси детали 20.600 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 22,
+        "key": "longitudinal:face:22",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 20.6,
+        "station_mm": 20.6,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD10",
+      "description": "Авто: плоская грань STEP №32; положение по оси детали 20.700 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 31,
+        "key": "longitudinal:face:31",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 20.7,
+        "station_mm": 20.7,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD11",
+      "description": "Авто: плоская грань STEP №25; положение по оси детали 21.400 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 24,
+        "key": "longitudinal:face:24",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 21.4,
+        "station_mm": 21.4,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD12",
+      "description": "Авто: плоская грань STEP №27; положение по оси детали 22.900 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 26,
+        "key": "longitudinal:face:26",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 22.9,
+        "station_mm": 22.9,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD13",
+      "description": "Авто: плоская грань STEP №29; положение по оси детали 23.700 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 28,
+        "key": "longitudinal:face:28",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 23.7,
+        "station_mm": 23.7,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD14",
+      "description": "Авто: плоская грань STEP №31; положение по оси детали 25.000 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 30,
+        "key": "longitudinal:face:30",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 25.0,
+        "station_mm": 25.0,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD15",
+      "description": "Авто: плоская грань STEP №35; положение по оси детали 25.500 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 34,
+        "key": "longitudinal:face:34",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 25.5,
+        "station_mm": 25.5,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "LCAD16",
+      "description": "Авто: плоская грань STEP №38; положение по оси детали 25.500 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 37,
+        "key": "longitudinal:face:37",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 25.5,
+        "station_mm": 25.5,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "17",
+      "description": "Авто: плоская грань STEP №4; положение по оси детали 26.000 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 3,
+        "key": "longitudinal:face:3",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 25.999999999999996,
+        "station_mm": 25.999999999999996,
+        "surface_type": "plane"
+      }
+    },
+    {
+      "id": "18",
+      "description": "Авто: плоская грань STEP №5; положение по оси детали 26.000 мм",
+      "process_meta": {
+        "category": "longitudinal",
+        "diameter_mm": 0.0,
+        "face_index": 4,
+        "key": "longitudinal:face:4",
+        "length_mm": 0.0,
+        "linear_direction": 1,
+        "nominal_mm": 26.0,
+        "station_mm": 26.0,
+        "surface_type": "plane"
+      }
     }
   ],
   "longitudinal_links": [
@@ -176,7 +2309,8 @@
       "end": "2",
       "nominal_mm": 3.35,
       "upper_deviation_mm": 0.05,
-      "lower_deviation_mm": -0.1
+      "lower_deviation_mm": -0.1,
+      "process_meta": null
     },
     {
       "label": "К2",
@@ -185,7 +2319,8 @@
       "end": "3",
       "nominal_mm": 5.15,
       "upper_deviation_mm": 0.1,
-      "lower_deviation_mm": -0.1
+      "lower_deviation_mm": -0.1,
+      "process_meta": null
     },
     {
       "label": "К3",
@@ -194,7 +2329,8 @@
       "end": "6",
       "nominal_mm": 13.15,
       "upper_deviation_mm": 0.2,
-      "lower_deviation_mm": -0.2
+      "lower_deviation_mm": -0.2,
+      "process_meta": null
     },
     {
       "label": "К4",
@@ -203,7 +2339,8 @@
       "end": "6",
       "nominal_mm": 6.0,
       "upper_deviation_mm": 0.075,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "К5",
@@ -212,7 +2349,8 @@
       "end": "7",
       "nominal_mm": 19.0,
       "upper_deviation_mm": 0.05,
-      "lower_deviation_mm": -0.1
+      "lower_deviation_mm": -0.1,
+      "process_meta": null
     },
     {
       "label": "К6",
@@ -221,7 +2359,8 @@
       "end": "15",
       "nominal_mm": 0.0,
       "upper_deviation_mm": -0.8,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "К7",
@@ -230,7 +2369,8 @@
       "end": "14",
       "nominal_mm": 0.0,
       "upper_deviation_mm": 0.15,
-      "lower_deviation_mm": -1.0
+      "lower_deviation_mm": -1.0,
+      "process_meta": null
     },
     {
       "label": "К8",
@@ -239,7 +2379,8 @@
       "end": "12",
       "nominal_mm": 2.1,
       "upper_deviation_mm": 0.1,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "К9",
@@ -248,7 +2389,8 @@
       "end": "9",
       "nominal_mm": 5.4,
       "upper_deviation_mm": 0.15,
-      "lower_deviation_mm": -0.05
+      "lower_deviation_mm": -0.05,
+      "process_meta": null
     },
     {
       "label": "К10",
@@ -257,7 +2399,8 @@
       "end": "9",
       "nominal_mm": 0.8,
       "upper_deviation_mm": 0.04,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "К11",
@@ -266,7 +2409,8 @@
       "end": "10",
       "nominal_mm": 5.3,
       "upper_deviation_mm": 0.1,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     },
     {
       "label": "К12",
@@ -275,7 +2419,8 @@
       "end": "1",
       "nominal_mm": 0.0,
       "upper_deviation_mm": 0.0,
-      "lower_deviation_mm": 0.0
+      "lower_deviation_mm": 0.0,
+      "process_meta": null
     }
   ]
 }

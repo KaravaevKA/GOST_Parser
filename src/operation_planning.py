@@ -30,10 +30,10 @@ MAX_OPERATION_COUNT = 20
 # Для отсутствующего в таблице Ky принимается 1.0: пространственное отклонение
 # не уменьшается, пока пользователь не задаст подтверждённое значение.
 OPERATION_PROCESS_DATA = {
-    "Черновое точение": {"roughness_um": 150, "defect_layer_um": 100, "ky": 0.06},
+    "Черновое точение": {"roughness_um": 115, "defect_layer_um": 75, "ky": 0.06},
     "Сверление": {"roughness_um": 150, "defect_layer_um": 100, "ky": 1.0},
     "Получистовое точение": {"roughness_um": 50, "defect_layer_um": 60, "ky": 0.05},
-    "Чистовое точение": {"roughness_um": 25, "defect_layer_um": 30, "ky": 0.04},
+    "Чистовое точение": {"roughness_um": 20, "defect_layer_um": 25, "ky": 0.04},
     "Тонкое точение": {"roughness_um": 10, "defect_layer_um": 20, "ky": 1.0},
     "Черновое шлифование": {"roughness_um": 40, "defect_layer_um": 50, "ky": 1.0},
     "Чистовое шлифование": {"roughness_um": 10, "defect_layer_um": 25, "ky": 1.0},

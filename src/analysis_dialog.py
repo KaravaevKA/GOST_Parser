@@ -1618,7 +1618,7 @@ class TechnologicalAnalysisWindow(QtWidgets.QMainWindow):
         )
         if chain_key == "diametral":
             diameter = float(surface.get("diameter", 0.0))
-            nominal = float(surface.get("nominal_mm", round(diameter)))
+            nominal = diameter
             surface_type = surface.get("type", "shaft")
             description = surface.get("description") or (
                 f"Авто: {'отверстие' if surface_type == 'hole' else 'вал'}, "
