@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from PySide6 import QtCore, QtGui, QtWidgets
@@ -170,6 +171,9 @@ class TechnologicalAnalysisWindow(QtWidgets.QMainWindow):
         )
         self.operations_table.horizontalHeader().setStretchLastSection(True)
         self.operations_table.verticalHeader().setVisible(False)
+        self.operations_table.cellChanged.connect(
+            self._operation_parameter_changed
+        )
         right_layout.addWidget(self.operations_table, 2)
 
         view_box = QtWidgets.QGroupBox("Автоматически построенные поверхности маршрута")
@@ -338,11 +342,13 @@ class TechnologicalAnalysisWindow(QtWidgets.QMainWindow):
         self.processing_title.setText(f"Операции для поверхности {surface['chain_id']}: {label}")
 
         table = self.operations_table
+        table_signals = QtCore.QSignalBlocker(table)
         table.setRowCount(0)
         if not operations:
             self.process_status.setText(
                 "Задайте число операций в таблице поверхностей."
             )
+            del table_signals
             self._refresh_process_graph()
             return
 
@@ -424,6 +430,54 @@ class TechnologicalAnalysisWindow(QtWidgets.QMainWindow):
             ))
         self._refresh_process_graph()
 
+    def _operation_parameter_changed(self, row, column):
+        if row <= 0 or column != 6:
+            return
+
+        surface = self._current_processing_surface()
+        item = self.operations_table.item(row, column)
+
+        if surface is None or item is None:
+            return
+
+        value = item.text().strip()
+
+        match = re.fullmatch(
+            r"(\d+(?:[.,]\d+)?)\s*/\s*(\d+(?:[.,]\d+)?)",
+            value
+        )
+
+        if value and match is None:
+            self._render_operation_sequence()
+            self.process_status.setText(
+                "Введите Rz/T в мкм, например 115/75."
+            )
+            return
+
+        self._write_current_processing_route()
+
+        route = self.processing_routes[surface["key"]]
+        operations = route.get("operations", [])
+
+        if row > len(operations):
+            return
+
+        stage = operations[row - 1]
+
+        if match:
+            stage["roughness_before_um"] = float(
+                match.group(1).replace(",", ".")
+            )
+            stage["defect_layer_before_um"] = float(
+                match.group(2).replace(",", ".")
+            )
+        else:
+            stage.pop("roughness_before_um", None)
+            stage.pop("defect_layer_before_um", None)
+
+        self._render_operation_sequence()
+        self._sync_operation_surfaces()
+        self._refresh_process_graph()
     def _calculate_route_for_surface(self, surface, route):
         """Пересчитать один маршрут по справочным данным и настройкам заготовки."""
         operations = []
@@ -540,7 +594,21 @@ class TechnologicalAnalysisWindow(QtWidgets.QMainWindow):
             grade = table.cellWidget(row, 4)
             if operation is None or grade is None:
                 continue
+            previous = route.get("operations", [])
+            old_stage = (
+                previous[row - 1]
+                if row <= len(previous) else {}
+            )
+
             operations.append({
+                **{
+                    key: old_stage[key]
+                    for key in (
+                        "roughness_before_um",
+                        "defect_layer_before_um"
+                    )
+                    if key in old_stage
+                },
                 "number": row,
                 "operation": operation.currentData(),
                 "grade": grade.currentData(),

@@ -186,6 +186,19 @@ def calculate_operation_route(*, operations: list[dict], final_nominal_mm: float
                 "message": f"Для операции {number} выберите операцию и квалитет.",
             }
         grade = int(grade)
+
+        if operation.get("roughness_before_um") is not None:
+            previous_rz = _nonnegative(
+                f"Rz перед операцией {number}",
+                operation["roughness_before_um"]
+            )
+
+        if operation.get("defect_layer_before_um") is not None:
+            previous_defect = _nonnegative(
+                f"T перед операцией {number}",
+                operation["defect_layer_before_um"]
+            )
+
         epsilon = _nonnegative(
             f"Погрешность установки операции {number}",
             operation.get("setup_error_um", 0),
